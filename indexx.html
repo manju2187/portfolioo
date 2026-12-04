@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manju Darshan K V | Portfolio</title>
+<meta name="description" content="Portfolio of Manju Darshan K V, B.Tech student in AI and Machine Learning at REVA University, Bengaluru.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#eef1f5; --ink:#16202e; --muted:#566275; --line:#c9d1dc;
+  --blue:#1f4fd8; --mint:#c6f0dc; --panel:#ffffff;
+  --head:"Bricolage Grotesque",system-ui,sans-serif;
+  --body:"Source Serif 4",Georgia,serif;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:18px/1.65 var(--body)}
+a{color:var(--blue)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;background:var(--paper);border-bottom:1px solid var(--line);z-index:5}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
+nav b{font:800 20px var(--head)}
+nav ul{list-style:none;padding:0;display:flex;gap:20px;flex-wrap:wrap;font:600 15px var(--head)}
+nav a{text-decoration:none;color:var(--ink)}
+nav a:hover{color:var(--blue)}
+.hero{padding:96px 0 72px}
+.hero h1{font:800 clamp(44px,10.5vw,124px)/.92 var(--head);letter-spacing:-.04em}
+.hero p{max-width:34em;margin-top:28px;font-size:21px;color:var(--muted)}
+.btns{display:flex;gap:12px;margin-top:32px;flex-wrap:wrap}
+.btn{font:600 16px var(--head);padding:13px 22px;border-radius:6px;text-decoration:none;border:2px solid var(--ink);color:var(--ink)}
+.btn.main{background:var(--blue);border-color:var(--blue);color:#fff}
+.btn:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+section{padding:64px 0;border-top:1px solid var(--line)}
+h2{font:800 clamp(32px,5vw,48px)/1.05 var(--head);letter-spacing:-.02em;margin-bottom:28px}
+h3{font:600 22px var(--head)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.edu{background:var(--panel);border-left:6px solid var(--blue);padding:24px 28px}
+.edus{display:grid;gap:16px}
+.edu small,.card small{color:var(--muted);font-size:15px}
+.skills{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0}
+.skills li{background:var(--mint);padding:7px 14px;border-radius:999px;font:600 15px var(--head)}
+.group{margin-bottom:22px}
+.group h3{margin-bottom:10px;font-size:18px;color:var(--muted)}
+.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
+.card{background:var(--panel);padding:26px;border-radius:4px;display:flex;flex-direction:column;gap:10px}
+.card:first-child{grid-column:1/-1;border-left:6px solid var(--blue)}
+.card .tags{font:600 14px var(--head);color:var(--blue)}
+.card a{font:600 16px var(--head);margin-top:auto}
+form{display:grid;gap:14px;max-width:520px}
+label{font:600 15px var(--head)}
+input,textarea{width:100%;font:17px var(--body);padding:12px;border:2px solid var(--line);border-radius:4px;background:var(--panel);color:var(--ink)}
+textarea{min-height:130px;resize:vertical}
+button{font:600 16px var(--head);padding:13px 22px;border:0;border-radius:6px;background:var(--blue);color:#fff;cursor:pointer;justify-self:start}
+button:hover{background:var(--ink)}
+.links{list-style:none;padding:0;display:grid;gap:10px;font:600 17px var(--head)}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:15px}
+@media(max-width:760px){.cols{grid-template-columns:1fr;gap:32px}.hero{padding:56px 0 48px}body{font-size:17px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <b>Manju Darshan K V</b>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#resume">Resume</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <h1>Manju<br>Darshan K V</h1>
+    <p>B.Tech student in Artificial Intelligence and Machine Learning at REVA University, Bengaluru. I build web projects and learn how to make machines learn from data.</p>
+    <div class="btns">
+      <a class="btn main" href="#projects">See my projects</a>
+      <a class="btn" href="#contact">Contact me</a>
+    </div>
+  </div>
+</header>
+
+<section id="about">
+  <div class="wrap cols">
+    <div>
+      <h2>About me</h2>
+    </div>
+    <div>
+      <p>I am a B.Tech student in Artificial Intelligence and Machine Learning at REVA University. I program in C, C++ and Python, and I use PyTorch to build and train models.</p>
+      <p style="margin-top:14px">I have built a fighter jet data analysis project and a blind assistance cap with 360 degree obstacle detection. I hold an IBM certificate (2026) and I am looking for internships where I can work on real AI problems.</p>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap">
+    <h2>Education</h2>
+    <div class="edus">
+      <div class="edu">
+        <h3>B.Tech in Artificial Intelligence and Machine Learning</h3>
+        <p>REVA University, Bengaluru</p>
+        <small>Graduating 2029. CGPA: 9.2</small>
+      </div>
+      <div class="edu">
+        <h3>Class 12</h3>
+        <small>92%</small>
+      </div>
+      <div class="edu">
+        <h3>Class 10</h3>
+        <small>84%</small>
+      </div>
+      <div class="edu">
+        <h3>IBM certificate</h3>
+        <small>Issued by IBM, 2026</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2>Technical skills</h2>
+    <div class="group"><h3>Programming languages</h3>
+      <ul class="skills"><li>C</li><li>C++</li><li>Python</li></ul></div>
+    <div class="group"><h3>Machine learning and data</h3>
+      <ul class="skills"><li>PyTorch</li><li>Data cleaning</li><li>Train/test splitting</li><li>Regression</li><li>Tree-based methods</li></ul></div>
+    <div class="group"><h3>Tools</h3>
+      <ul class="skills"><li>Git</li><li>GitHub</li><li>Bash</li><li>Google Antigravity</li><li>Google AI Studio</li><li>Vercel</li></ul></div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <h2>Projects</h2>
+    <div class="projects">
+      <article class="card">
+        <h3>Fighter jet analysis</h3>
+        <small>Data analysis project</small>
+        <p>Analysis of fighter jet data in Python: cleaning the dataset, exploring it and drawing conclusions from the results.</p>
+        <span class="tags">Python, Data analysis</span>
+        <a href="https://github.com/manju2187/fighter-jet-analysis">View on GitHub</a>
+      </article>
+      <article class="card">
+        <h3>Blind assistance cap</h3>
+        <small>Wearable assistive device</small>
+        <p>A cap that detects obstacles in all directions (360 degrees) and warns the wearer in time to prevent collisions.</p>
+        <span class="tags">Detection, Safety, Embedded</span>
+      </article>
+      <article class="card">
+        <h3>Git and GitHub practice</h3>
+        <small>Version control workflow</small>
+        <p>Cloned a repository, edited code, and used branches and merges to practise the full Git workflow.</p>
+        <span class="tags">Git, GitHub, Bash</span>
+        <a href="https://github.com/manju2187/git-practice">View on GitHub</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="resume">
+  <div class="wrap">
+    <h2>Resume</h2>
+    <p style="margin-bottom:20px">Download my resume for the full list of education, skills and projects.</p>
+    <!-- EDIT: put your resume file in the same folder and name it resume.pdf -->
+    <a class="btn main" href="resume.pdf" download>Download resume (PDF)</a>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap cols">
+    <div>
+      <h2>Contact</h2>
+      <ul class="links">
+        <li><a href="mailto:manjudarshana.kv@gmail.com">manjudarshana.kv@gmail.com</a></li>
+        <li><a href="https://github.com/manju2187">github.com/manju2187</a></li>
+        <li><a href="tel:+919481150801">+91 94811 50801</a></li>
+        <li>Bengaluru, India</li>
+      </ul>
+    </div>
+    <form id="contactForm">
+      <div><label for="name">Name</label><input id="name" required></div>
+      <div><label for="email">Email</label><input id="email" type="email" required></div>
+      <div><label for="msg">Message</label><textarea id="msg" required></textarea></div>
+      <button type="submit">Send message</button>
+      <p id="status" role="status"></p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">Manju Darshan K V, Bengaluru. Built with Google AI Studio and Google Antigravity, hosted on Vercel.</div>
+</footer>
+
+<script>
+  // Opens the visitor's email app with the message filled in (no server needed).
+  document.getElementById('contactForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var n=document.getElementById('name').value, m=document.getElementById('msg').value;
+    var from=document.getElementById('email').value;
+    var body=encodeURIComponent(m+'\n\nFrom: '+n+' ('+from+')');
+    window.location.href='mailto:manjudarshana.kv@gmail.com?subject='+encodeURIComponent('Portfolio message from '+n)+'&body='+body;
+    document.getElementById('status').textContent='Opening your email app to send the message.';
+  });
+</script>
+</body>
+</html>
